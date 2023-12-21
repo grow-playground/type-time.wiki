@@ -1,6 +1,6 @@
 # TypeTime
 
-## [메인페이지]()
+## [메인페이지](https://github.com/grow-playground/type-time/wiki)
 
 ### 팀 문화
 
